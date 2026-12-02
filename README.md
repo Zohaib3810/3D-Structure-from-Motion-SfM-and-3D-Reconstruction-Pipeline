@@ -120,10 +120,4 @@ pip install numpy opencv-python networkx scipy matplotlib plotly
 
 ---
 
-## Interactive Previews
-
-| Multi-View Camera Setup | Reconstructed 3D Mesh |
-| :---: | :---: |
-| ![image](https://raw.githubusercontent.com/colab-composer/sfm-reconstruction/main/assets/cameras.png) | ![image](https://raw.githubusercontent.com/colab-composer/sfm-reconstruction/main/assets/mesh.png) |
-
 *Note: The images above illustrate the final camera viewing positions (red pyramids) standing in front of the vertical architectural facade reconstructed in true architectural coordinates (X: Width, Y: Depth, Z: Height).*
